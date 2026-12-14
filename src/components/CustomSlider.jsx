@@ -3,9 +3,9 @@ import React from 'react';
 // Swiper Slider :
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation, Pagination } from 'swiper/modules';
-import 'swiper/scss';
-import 'swiper/scss/navigation';
-import 'swiper/scss/pagination';
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
 
 // Assets | Icons | Logos :
 import NavigationLogo from '../assets/icons/next-icon.svg'
