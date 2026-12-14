@@ -3,8 +3,8 @@ import React from 'react';
 // Swiper Slider :
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
-import 'swiper/scss';
-import 'swiper/scss/navigation';
+import 'swiper/css';
+import 'swiper/css/navigation';
 
 // css :
 import './style/BrandSlider.scss'
